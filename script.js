@@ -1,3 +1,4 @@
 function startVoice() {
-alert("Voice input will be added soon!");
+document.getElementById("result").innerHTML =
+"⚠ High Flood Risk Detected Near Dam Area";
 }
